@@ -1,5 +1,3 @@
-# So you have a problem
-
 ### Encrypt.so / encrypt.dll error
 Follow this link and download library for your OS.
 https://github.com/PokemonGoMap/PokemonGo-Map/tree/develop/pogom/libencrypt
