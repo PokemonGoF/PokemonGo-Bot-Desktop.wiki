@@ -29,10 +29,11 @@ It's probably beacuse you provided too little information. Please follow instruc
 Check out https://github.com/PokemonGoF/PokemonGo-Bot-Desktop/issues/51#issuecomment-236888095
 
 ### How do I edit the config?
+_**This is just a temporary solution. In future versions we will enhance the ability to edit the config.**_
 #### Mac
 1. Download [PokemonGofBot.app](https://github.com/PokemonGoF/PokemonGo-Bot-Desktop/releases)
 2. Right click PokemonGofBot.app and click _"Show Package Contents"_
 3. Goto `Contents/Resources/app/gofbot/configs/config.json`
 4. Follow [this](https://github.com/PokemonGoF/PokemonGo-Bot/blob/dev/docs/configuration_files.md#sniping-movetolocation) guide to edit the `config.json`
 #### Windows
-
+Currently we do not know how to edit the config for Windows; however, in future versions we will add the ability to edit the config in the desktop applicacion. 
