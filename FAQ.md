@@ -28,4 +28,11 @@ It's probably beacuse you provided too little information. Please follow instruc
 ### No module named pgoapi
 Check out https://github.com/PokemonGoF/PokemonGo-Bot-Desktop/issues/51#issuecomment-236888095
 
+### How do I edit the config?
+#### Mac
+1. Download [PokemonGofBot.app](https://github.com/PokemonGoF/PokemonGo-Bot-Desktop/releases)
+2. Right click PokemonGofBot.app and click _"Show Package Contents"_
+3. Goto `Contents/Resources/app/gofbot/configs/config.json`
+4. Follow [this](https://github.com/PokemonGoF/PokemonGo-Bot/blob/dev/docs/configuration_files.md#sniping-movetolocation) guide to edit the `config.json`
+#### Windows
 
