@@ -29,7 +29,7 @@ It's probably beacuse you provided too little information. Please follow instruc
 Check out https://github.com/PokemonGoF/PokemonGo-Bot-Desktop/issues/51#issuecomment-236888095
 
 ### How do I edit the config?
-_**This is just a temporary solution. In future versions we will enhance the ability to edit the config.**_
+_This is just a temporary solution. In future versions we will enhance the ability to edit the config_
 #### Mac
 1. Download [PokemonGofBot.app](https://github.com/PokemonGoF/PokemonGo-Bot-Desktop/releases)
 2. Right click PokemonGofBot.app and click _"Show Package Contents"_
