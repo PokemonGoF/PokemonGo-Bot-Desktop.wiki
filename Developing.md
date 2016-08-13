@@ -1,5 +1,5 @@
-## Getting Started
-### macOS
+### Getting Started
+#### macOS
 ```
 git clone --recursive https://github.com/PokemonGoF/PokemonGo-Bot-Desktop
 brew install python node wget
@@ -7,7 +7,7 @@ cd PokemonGo-Bot-Desktop
 npm install
 ```
 
-### Linux
+#### Linux
 Install [Node.js](https://nodejs.org/en/)
 ```
 git clone --recursive https://github.com/PokemonGoF/PokemonGo-Bot-Desktop
@@ -16,7 +16,7 @@ cd PokemonGo-Bot-Desktop
 npm install
 ```
 
-### Windows
+#### Windows
 Install [git bash](https://git-scm.com/downloads)  
 Install [Python 2.7](https://www.python.org/downloads/)  
 Install [Node.js](https://nodejs.org/en/)  
@@ -27,12 +27,12 @@ cd PokemonGo-Bot-Desktop
 npm install
 ```
 
-## Run
+### Run
 ```
 npm start
 ```
 
-## Update
+### Update
 ```
 git pull
 npm install
